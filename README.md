@@ -1,6 +1,6 @@
-# FabSwingers Chat Enhancements
+# Chat Enhancements
 
-A Tampermonkey userscript that adds useful features to the FabSwingers chat.
+A Tampermonkey userscript that adds useful features to the  chat.
 
 ## Features
 
@@ -57,7 +57,7 @@ The script will automatically update when new versions are released.
 
 ## Usage
 
-Once installed, visit the FabSwingers chat. You'll see three buttons in the top-right corner:
+Once installed, visit the  chat. You'll see three buttons in the top-right corner:
 
 | Button | Function |
 |--------|----------|
