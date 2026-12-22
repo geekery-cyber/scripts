@@ -39,13 +39,13 @@ A Tampermonkey userscript that adds useful features to the chat.
 
 **Method A: Direct Install (if Tampermonkey prompts automatically)**
 
-Click this link: **<a href="https://git.upto.im/geekery/scripts/raw/branch/main/cams.user.js" target="_blank">Install Script</a>**
+Click this link: **<a href="https://raw.githubusercontent.com/geekery-cyber/scripts/refs/heads/main/cams.user.js" target="_blank">Install Script</a>**
 
 If Tampermonkey opens automatically, click "Install" and you're done.
 
 **Method B: Manual Install (if the link just shows code)**
 
-1. Go to the script URL: https://git.upto.im/geekery/scripts/raw/branch/main/cams.user.js
+1. Go to the script URL: https://raw.githubusercontent.com/geekery-cyber/scripts/refs/heads/main/cams.user.js
 2. Select all the code (Ctrl+A / Cmd+A) and copy it (Ctrl+C / Cmd+C)
 3. Click the Tampermonkey icon in your browser toolbar
 4. Select "Create a new script..."
